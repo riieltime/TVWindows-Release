@@ -85,11 +85,11 @@ Favorit awal diisi otomatis dari aplikasi populer yang terpasang (YouTube, Netfl
 Buka **^ → Tampilan & wallpaper → Periksa pembaruan**. Jika ada versi baru, tekan **Unduh & pasang** dan setujui pemasangan di layar. Pertama kali, TV akan meminta izin "pasang aplikasi dari sumber tidak dikenal" untuk Desktop TV. Android hanya memasang pembaruan yang ditandatangani dengan kunci yang sama, jadi file palsu akan ditolak.
 
 ## Catatan penting
-- **Data sepakbola** memakai endpoint publik ESPN yang **tidak resmi**, sehingga bentuk datanya bisa berubah tanpa pemberitahuan. Untuk **BRI Super League**, data diambil dari situs resmi I.League (`ileague.id`) dengan membaca halaman web, jadi bisa berhenti bekerja bila tampilan situsnya berubah.
+- **Data sepakbola** memakai endpoint publik ESPN yang **tidak resmi**, sehingga bentuk datanya bisa berubah tanpa pemberitahuan. Untuk **BRI Super League**, data diambil dari situs resmi I.League dengan membaca halaman web, jadi bisa berhenti bekerja bila tampilan situsnya berubah.
 - **Gemini (opsional)**: bila ESPN tidak punya laga mendatang tim favoritmu, kamu bisa memasukkan kunci API Gemini gratis sendiri untuk perkiraan jadwal dan siaran TV. Hasilnya berasal dari pencarian web, **bukan data resmi dan bisa keliru**. Kunci disimpan di TV-mu sendiri, tidak dikirim ke tempat lain selain ke Google.
 - **Adzan saat standby** bergantung pada perilaku TV. Sebagian TV menidurkan sistem sepenuhnya saat mati dengan remote, dan alarm tidak bisa membangunkannya.
 - Wallpaper dan logo Start digambar sendiri lewat kode (bukan aset Microsoft). Font salam dan jam memakai **Story Script** (SIL Open Font License); font lain memakai sans-serif sistem.
-- Emoji cuaca bergantung pada font emoji di TV; bila tampil kotak, ganti `WeatherFormat.kt` dengan ikon sendiri.
+- Emoji cuaca bergantung pada font emoji di TV.
 - **Tidak menyediakan playlist M3U maupun akun Xtream.** Cari sendiri dan gunakan playlist resmi atau yang memang boleh kamu tonton, agar tidak melanggar aturan.
 
 ## Terima kasih dan selamat mencoba
