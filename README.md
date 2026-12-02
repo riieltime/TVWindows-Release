@@ -1,6 +1,6 @@
 # Desktop TV — Launcher Android TV bergaya Windows 11 💻
 
-![Beranda Desktop TV](images/beranda.jpg)
+![Beranda Desktop TV](images/banner.png)
 
 📺 Launcher untuk Android TV yang tampil seperti Windows 11. Dibuat dengan Kotlin dan Jetpack Compose for TV, dan bisa dikendalikan penuh dengan D-pad remote.
 
