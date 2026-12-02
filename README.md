@@ -29,6 +29,9 @@ Favorit awal diisi otomatis dari aplikasi populer yang terpasang (YouTube, Netfl
    ```
    adb connect <IP-TV>:5555
    ```
+   ```
+   adb install <nama_file.apk>
+   ```
 2. Tekan Home di TV, pilih **Desktop TV**, lalu "Selalu". Jika TV tidak menawarkan pilihan launcher, atur lewat Pengaturan → Aplikasi → Aplikasi default → Layar utama (nama menu beda per merek; sebagian Google TV tidak mengizinkan mengganti launcher).
 
 ## Catatan penting
@@ -37,5 +40,4 @@ Favorit awal diisi otomatis dari aplikasi populer yang terpasang (YouTube, Netfl
 - Emoji cuaca bergantung pada font emoji di TV; bila tampil kotak, ganti `WeatherFormat.kt` dengan ikon sendiri.
 - Tidak menyediakan playlist m3u8 ataupun xtream code, silahkan cari sendiri dan gunakan playlist resmi agar tidak melanggar aturan
 
-# Silahkan Download dan pasang di TV anda gunakan dengan bijak! 
-# Segala sesuatu yang timbul setelah anda menginstall aplikasi ini bukan tanggung jawab kami 
+## Terima Kasih dan Selamat Mencoba
