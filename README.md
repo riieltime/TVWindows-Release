@@ -24,6 +24,9 @@ Kotlin + Jetpack Compose for TV. Navigasi penuh dengan D-pad remote.
 
 Favorit awal diisi otomatis dari aplikasi populer yang terpasang (YouTube, Netflix, dll.), lalu bisa diubah bebas.
 
+## Unduh Disini ⬇️
+🚀 https://github.com/riieltime/TVWindows-Release/ 🚀
+
 ## Pasang
 1. Pasang ke TV lewat ADB:
    ```
