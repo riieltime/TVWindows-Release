@@ -1,5 +1,7 @@
 # Desktop TV — Launcher Android TV bergaya Windows 11 💻
 
+![Beranda Desktop TV](images/beranda.jpg)
+
 📺 Launcher untuk Android TV yang tampil seperti Windows 11. Dibuat dengan Kotlin dan Jetpack Compose for TV, dan bisa dikendalikan penuh dengan D-pad remote.
 
 > Proyek hobi, tidak berafiliasi dengan Microsoft. "Windows" hanya menggambarkan gaya tampilannya.
@@ -42,7 +44,11 @@ Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi
 - **Salam dan jam** dengan font tulisan tangan, plus kartu **jadwal sholat** dan kalender Hijriyah.
 - **Adzan**: otomatis pada waktu sholat yang kamu pilih, dengan suara Subuh terpisah. Bisa berbunyi saat TV standby atau sedang di aplikasi lain, dan bisa dimatikan.
 - **Widget cuaca** (Open-Meteo): kondisi, suhu, terasa, lembap, angin, peluang hujan, per jam, dan 5 hari.
-- **Widget tim favorit**: pilih satu tim dari liga yang tersedia, lalu lihat hasil terakhir, laga berikutnya, dan **klasemen** lengkap dengan logo tim. Liga: Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Champions League, dan BRI Super League.
+- **Widget sepakbola** dengan tiga tab:
+  - **Hari ini**: jadwal dan skor laga dari semua liga yang tersedia, liga tim favoritmu di atas, plus stasiun TV yang menyiarkan (bila tersedia).
+  - **Tim saya**: hasil terakhir dan laga berikutnya, lengkap dengan peringkat. Bisa memilih **sampai 3 tim favorit** dari liga mana pun.
+  - **Klasemen**: tabel liga tim favoritmu, lengkap dengan logo tim.
+  - **Liga**: Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Champions League, dan BRI Super League.
 - **Widget bisa dimatikan** satu per satu (cuaca, muslim, sepakbola), dan latarnya dibuat transparan agar wallpaper tetap terlihat.
 - **Kustomisasi TV lewat HP-mu!** 📱 karena mengetik dengan remote begitu merepotkan, TV menampilkan sebuah alamat dan PIN; buka alamat itu di browser HP (satu Wi-Fi dengan TV), yang bisa kamu lakukan adalah:
   - **Kirim link playlist M3U, akun Xtream, atau file M3U** langsung dari HP, dengan tempel (paste) atau pilih file.
@@ -62,7 +68,7 @@ Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi
 | OK pada ikon | Buka aplikasi |
 | **Tahan OK** pada ikon | Menu: sematkan/lepas dari taskbar, geser urutan, info, copot pasang |
 | OK pada widget cuaca | Menu: ganti kota, ukuran, muat ulang |
-| Tombol ⋯ pada widget sepakbola | Menu: pilih tim favorit, ukuran, muat ulang, kunci Gemini |
+| Kiri/kanan pada tab widget sepakbola | Pindah tab (Hari ini / Tim saya / Klasemen) |
 | Tombol ^ di taskbar | Pengaturan TV, jaringan, IPTV, input, wallpaper & tampilan |
 | Kiri saat memutar IPTV | Buka daftar saluran (tekan sekali untuk saluran, dua kali untuk grup) |
 | Back | Tutup Start Menu / panel / menu |
@@ -86,10 +92,10 @@ Buka **^ → Tampilan & wallpaper → Periksa pembaruan**. Jika ada versi baru, 
 
 ## Catatan penting
 - **Data sepakbola** memakai endpoint publik ESPN yang **tidak resmi**, sehingga bentuk datanya bisa berubah tanpa pemberitahuan. Untuk **BRI Super League**, data diambil dari situs resmi I.League dengan membaca halaman web, jadi bisa berhenti bekerja bila tampilan situsnya berubah.
-- **Gemini (opsional)**: bila ESPN tidak punya laga mendatang tim favoritmu, kamu bisa memasukkan kunci API Gemini gratis sendiri untuk perkiraan jadwal dan siaran TV. Hasilnya berasal dari pencarian web, **bukan data resmi dan bisa keliru**. Kunci disimpan di TV-mu sendiri, tidak dikirim ke tempat lain selain ke Google.
+- **Gemini (opsional)**: untuk laga mendatang yang tidak ada di ESPN maupun ileague.id, kamu bisa memasukkan kunci API Gemini gratis sendiri. Hasilnya dari pencarian web, bukan data resmi, dan bisa keliru.
 - **Adzan saat standby** bergantung pada perilaku TV. Sebagian TV menidurkan sistem sepenuhnya saat mati dengan remote, dan alarm tidak bisa membangunkannya.
-- Wallpaper dan logo Start digambar sendiri lewat kode (bukan aset Microsoft). Font salam dan jam memakai **Story Script** (SIL Open Font License); font lain memakai sans-serif sistem.
-- Emoji cuaca bergantung pada font emoji di TV.
+- **Wallpaper dan logo Start** digambar sendiri lewat kode (bukan aset Microsoft). Font salam dan jam memakai **Story Script** (SIL Open Font License); font lain memakai sans-serif sistem.
+- **Emoji cuaca** bergantung pada font emoji di TV.
 - **Tidak menyediakan playlist M3U maupun akun Xtream.** Cari sendiri dan gunakan playlist resmi atau yang memang boleh kamu tonton, agar tidak melanggar aturan.
 
 ## Terima kasih dan selamat mencoba
