@@ -1,17 +1,17 @@
-# Desktop TV — Launcher Android TV bergaya Windows 11
+# Desktop TV — Launcher Android TV bergaya Windows 11 💻
 
-Launcher untuk Android TV yang tampil seperti Windows 11. Dibuat dengan Kotlin dan Jetpack Compose for TV, dan bisa dikendalikan penuh dengan D-pad remote.
+📺 Launcher untuk Android TV yang tampil seperti Windows 11. Dibuat dengan Kotlin dan Jetpack Compose for TV, dan bisa dikendalikan penuh dengan D-pad remote.
 
 > Proyek hobi, tidak berafiliasi dengan Microsoft. "Windows" hanya menggambarkan gaya tampilannya.
 
-## Unduh ⬇️
+⬇️ ## Unduh
 Ambil APK terbaru di halaman rilis:
 
 🚀 **https://github.com/riieltime/TVWindows-Release/releases** 🚀
 
 Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi (lihat bagian *Pembaruan*).
 
-## Persyaratan sistem
+📜 ## Persyaratan sistem
 
 | | Kebutuhan |
 |---|---|
@@ -23,9 +23,9 @@ Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi
 | Internet | Diperlukan untuk cuaca, sepakbola, IPTV, dan pembaruan. Jam, jadwal sholat, dan adzan berjalan **tanpa internet** |
 | Perangkat tambahan (opsional) | HP di jaringan Wi-Fi yang sama, untuk mengirim wallpaper, playlist IPTV, dan kunci API lewat halaman web dari TV |
 
-**Sudah diuji di:** TV Coocaa (Android TV). Di merek lain mungkin ada perbedaan, terutama cara mengganti launcher bawaan dan perilaku saat TV standby.
+☑️ **Sudah diuji di:** TV Coocaa (Android TV). Di merek lain mungkin ada perbedaan, terutama cara mengganti launcher bawaan dan perilaku saat TV standby. ☑️
 
-**Tidak didukung:** perangkat Android di bawah 8.0, serta HP dan tablet biasa (aplikasi ini dibuat untuk layar TV dan remote).
+⚠️ **Tidak didukung:** perangkat Android di bawah 8.0, serta HP dan tablet biasa (aplikasi ini dibuat untuk layar TV dan remote). ⚠️
 
 ### Izin yang diminta
 - **Internet dan status jaringan**: memuat cuaca, jadwal bola, dan siaran IPTV.
@@ -43,8 +43,11 @@ Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi
 - **Adzan**: otomatis pada waktu sholat yang kamu pilih, dengan suara Subuh terpisah. Bisa berbunyi saat TV standby atau sedang di aplikasi lain, dan bisa dimatikan.
 - **Widget cuaca** (Open-Meteo): kondisi, suhu, terasa, lembap, angin, peluang hujan, per jam, dan 5 hari.
 - **Widget tim favorit**: pilih satu tim dari liga yang tersedia, lalu lihat hasil terakhir, laga berikutnya, dan **klasemen** lengkap dengan logo tim. Liga: Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Champions League, dan BRI Super League.
-- **Wallpaper dari HP**: kirim foto dari browser HP, tanpa kabel.
 - **Widget bisa dimatikan** satu per satu (cuaca, muslim, sepakbola), dan latarnya dibuat transparan agar wallpaper tetap terlihat.
+- **Kustomisasi TV lewat HP-mu!** 📱 karena mengetik dengan remote begitu merepotkan, TV menampilkan sebuah alamat dan PIN; buka alamat itu di browser HP (satu Wi-Fi dengan TV), yang bisa kamu lakukan adalah:
+  - **Kirim link playlist M3U, akun Xtream, atau file M3U** langsung dari HP, dengan tempel (paste) atau pilih file.
+  - **Ganti wallpaper** dengan foto dari galeri HP. Fotonya otomatis diperkecil agar ringan, dan bisa dikembalikan ke wallpaper bawaan kapan saja.
+  - **Tidak perlu aplikasi tambahan di HP.** Datanya hanya lewat jaringan rumahmu, dilindungi PIN 4 angka acak yang dibuat setiap dialog input dibuka, dan halaman inputnya hanya aktif selama dialog itu terbuka di TV.
 - **IPTV Player**:
   - Mendukung HLS dan DASH, termasuk ClearKey dan Widevine.
   - Playlist dari **link M3U, akun Xtream, file, atau kiriman dari HP**.
