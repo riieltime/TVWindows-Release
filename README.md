@@ -6,14 +6,14 @@
 
 > Proyek hobi, tidak berafiliasi dengan Microsoft. "Windows" hanya menggambarkan gaya tampilannya.
 
-⬇️ ## Unduh
+## ⬇️ Unduh
 Ambil APK terbaru di halaman rilis:
 
 🚀 **https://github.com/riieltime/TVWindows-Release/releases** 🚀
 
 Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi (lihat bagian *Pembaruan*).
 
-📜 ## Persyaratan sistem
+## 🛰️ Persyaratan sistem
 
 | | Kebutuhan |
 |---|---|
@@ -25,18 +25,19 @@ Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi
 | Internet | Diperlukan untuk cuaca, sepakbola, IPTV, dan pembaruan. Jam, jadwal sholat, dan adzan berjalan **tanpa internet** |
 | Perangkat tambahan (opsional) | HP di jaringan Wi-Fi yang sama, untuk mengirim wallpaper, playlist IPTV, dan kunci API lewat halaman web dari TV |
 
-☑️ **Sudah diuji di:** TV Coocaa (Android TV). Di merek lain mungkin ada perbedaan, terutama cara mengganti launcher bawaan dan perilaku saat TV standby. ☑️
+## ☑️ **Sudah diuji di:** TV Coocaa (Android TV). Di merek lain mungkin ada perbedaan, terutama cara mengganti launcher bawaan dan perilaku saat TV standby. ☑️
 
-⚠️ **Tidak didukung:** perangkat Android di bawah 8.0, serta HP dan tablet biasa (aplikasi ini dibuat untuk layar TV dan remote). ⚠️
+## ⚠️ **Tidak didukung:** perangkat Android di bawah 8.0, serta HP dan tablet biasa (aplikasi ini dibuat untuk layar TV dan remote). ⚠️
 
-### Izin yang diminta
+## 🚨 Izin yang diminta
 - **Internet dan status jaringan**: memuat cuaca, jadwal bola, dan siaran IPTV.
 - **Layanan latar belakang (media) dan notifikasi**: memutar adzan saat TV standby atau saat membuka aplikasi lain.
 - **Wake lock**: menjaga pemutaran adzan dan siaran tetap berjalan.
 - **Pasang aplikasi dari sumber tidak dikenal**: hanya untuk fitur pembaruan dalam aplikasi, diminta saat pertama kali memperbarui.
+- **Jalankan saat TV menyala**: memasang ulang alarm adzan setelah TV dihidupkan kembali atau aplikasi diperbarui.
 - **Copot pasang paket**: menghapus aplikasi dari menu tahan OK.
 
-## Fitur
+## ✔️ Fitur
 - **Desktop**: wallpaper dan ikon semua aplikasi, mengalir ke bawah lalu ke kolom berikutnya.
 - **Taskbar**: tombol Start, kotak Cari, aplikasi favorit, cuaca mini di kiri, tray (Wi-Fi/Ethernet, volume dengan persentase), jam, dan tanggal di kanan. Tombol **^** membuka menu pengaturan tambahan.
 - **Start Menu**: pencarian, "Disematkan" (favorit), "Semua aplikasi", dan tombol Pengaturan.
@@ -47,8 +48,7 @@ Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi
 - **Widget sepakbola** dengan tiga tab:
   - **Hari ini**: jadwal dan skor laga dari semua liga yang tersedia, liga tim favoritmu di atas, plus stasiun TV yang menyiarkan (bila tersedia).
   - **Tim saya**: hasil terakhir dan laga berikutnya, lengkap dengan peringkat. Bisa memilih **sampai 3 tim favorit** dari liga mana pun.
-  - **Klasemen**: tabel liga tim favoritmu, lengkap dengan logo tim.
-  - **Liga**: Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Champions League, dan BRI Super League.
+  - **Klasemen**: tabel liga tim favoritmu, lengkap dengan logo tim, Liga : Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Champions League, dan BRI Super League.
 - **Widget bisa dimatikan** satu per satu (cuaca, muslim, sepakbola), dan latarnya dibuat transparan agar wallpaper tetap terlihat.
 - **Kustomisasi TV lewat HP-mu!** 📱 karena mengetik dengan remote begitu merepotkan, TV menampilkan sebuah alamat dan PIN; buka alamat itu di browser HP (satu Wi-Fi dengan TV), yang bisa kamu lakukan adalah:
   - **Kirim link playlist M3U, akun Xtream, atau file M3U** langsung dari HP, dengan tempel (paste) atau pilih file.
@@ -62,7 +62,7 @@ Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi
   - Sambung ulang otomatis saat siaran putus.
 - **Pembaruan dalam aplikasi** dari halaman rilis, dengan pemeriksaan otomatis harian yang bisa dimatikan.
 
-## Kontrol remote
+## ✔️ Kontrol remote
 | Aksi | Hasil |
 |---|---|
 | OK pada ikon | Buka aplikasi |
@@ -76,7 +76,7 @@ Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi
 
 Favorit awal diisi otomatis dari aplikasi populer yang terpasang (YouTube, Netflix, dll.), lalu bisa diubah bebas.
 
-## Pasang
+## ✔️ Pasang
 1. Unduh file `DesktopTV-v<versi>.apk` dari halaman rilis di atas.
 2. Pasang ke TV, salah satu dari:
    - **Flashdisk**: salin APK ke flashdisk, colokkan ke TV, lalu buka lewat pengelola file.
@@ -90,7 +90,7 @@ Favorit awal diisi otomatis dari aplikasi populer yang terpasang (YouTube, Netfl
 ## Pembaruan
 Buka **^ → Tampilan & wallpaper → Periksa pembaruan**. Jika ada versi baru, tekan **Unduh & pasang** dan setujui pemasangan di layar. Pertama kali, TV akan meminta izin "pasang aplikasi dari sumber tidak dikenal" untuk Desktop TV. Android hanya memasang pembaruan yang ditandatangani dengan kunci yang sama, jadi file palsu akan ditolak.
 
-## Catatan penting
+## ⚠️ Catatan penting
 - **Data sepakbola** memakai endpoint publik ESPN yang **tidak resmi**, sehingga bentuk datanya bisa berubah tanpa pemberitahuan. Untuk **BRI Super League**, data diambil dari situs resmi I.League dengan membaca halaman web, jadi bisa berhenti bekerja bila tampilan situsnya berubah.
 - **Gemini (opsional)**: untuk laga mendatang yang tidak ada di ESPN maupun ileague.id, kamu bisa memasukkan kunci API Gemini gratis sendiri. Hasilnya dari pencarian web, bukan data resmi, dan bisa keliru.
 - **Adzan saat standby** bergantung pada perilaku TV. Sebagian TV menidurkan sistem sepenuhnya saat mati dengan remote, dan alarm tidak bisa membangunkannya.
