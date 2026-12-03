@@ -1,41 +1,10 @@
 # Desktop TV — Launcher Android TV bergaya Windows 11 💻
 
-![Beranda Desktop TV](images/banner.png)
+![Desktop TV, Windows 11 Style](images/banner.png)
 
 📺 Launcher untuk Android TV yang tampil seperti Windows 11. Dibuat dengan Kotlin dan Jetpack Compose for TV, dan bisa dikendalikan penuh dengan D-pad remote.
 
 > Proyek hobi, tidak berafiliasi dengan Microsoft. "Windows" hanya menggambarkan gaya tampilannya.
-
-## ⬇️ Unduh
-Ambil APK terbaru di halaman rilis:
-
-🚀 **https://github.com/riieltime/TVWindows-Release/releases** 🚀
-
-Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi (lihat bagian *Pembaruan*).
-
-## 🛰️ Persyaratan sistem
-
-| | Kebutuhan |
-|---|---|
-| Sistem operasi | **Android TV / Google TV, Android 8.0 (API 26) atau lebih baru** |
-| Perangkat | TV atau box Android TV yang mendukung launcher (`LEANBACK`), dengan remote berisi **D-pad** (atas, bawah, kiri, kanan, OK, Back) |
-| Layar | Dirancang untuk **Full HD (1920×1080)**; resolusi lain tetap bisa dipakai, ukuran tampilan bisa sedikit berbeda |
-| Memori | RAM **2 GB atau lebih** disarankan (belum diuji di perangkat 1 GB) |
-| Penyimpanan | Beberapa puluh MB untuk aplikasi, ditambah ruang untuk wallpaper dan daftar putar IPTV |
-| Internet | Diperlukan untuk cuaca, sepakbola, IPTV, dan pembaruan. Jam, jadwal sholat, dan adzan berjalan **tanpa internet** |
-| Perangkat tambahan (opsional) | HP di jaringan Wi-Fi yang sama, untuk mengirim wallpaper, playlist IPTV, dan kunci API lewat halaman web dari TV |
-
-## ☑️ **Sudah diuji di:** TV Coocaa (Android TV). Di merek lain mungkin ada perbedaan, terutama cara mengganti launcher bawaan dan perilaku saat TV standby. ☑️
-
-## ⚠️ **Tidak didukung:** perangkat Android di bawah 8.0, serta HP dan tablet biasa (aplikasi ini dibuat untuk layar TV dan remote). ⚠️
-
-## 🚨 Izin yang diminta
-- **Internet dan status jaringan**: memuat cuaca, jadwal bola, dan siaran IPTV.
-- **Layanan latar belakang (media) dan notifikasi**: memutar adzan saat TV standby atau saat membuka aplikasi lain.
-- **Wake lock**: menjaga pemutaran adzan dan siaran tetap berjalan.
-- **Pasang aplikasi dari sumber tidak dikenal**: hanya untuk fitur pembaruan dalam aplikasi, diminta saat pertama kali memperbarui.
-- **Jalankan saat TV menyala**: memasang ulang alarm adzan setelah TV dihidupkan kembali atau aplikasi diperbarui.
-- **Copot pasang paket**: menghapus aplikasi dari menu tahan OK.
 
 ## ✔️ Fitur
 - **Desktop**: wallpaper dan ikon semua aplikasi, mengalir ke bawah lalu ke kolom berikutnya.
@@ -48,7 +17,9 @@ Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi
 - **Widget sepakbola** dengan tiga tab:
   - **Hari ini**: jadwal dan skor laga dari semua liga yang tersedia, liga tim favoritmu di atas, plus stasiun TV yang menyiarkan (bila tersedia).
   - **Tim saya**: hasil terakhir dan laga berikutnya, lengkap dengan peringkat. Bisa memilih **sampai 3 tim favorit** dari liga mana pun.
-  - **Klasemen**: tabel liga tim favoritmu, lengkap dengan logo tim, Liga : Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Champions League, dan BRI Super League.
+  - **Klasemen**: tabel liga tim favoritmu, lengkap dengan logo tim.
+
+  Liga yang tersedia: Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Champions League, dan BRI Super League.
 - **Widget bisa dimatikan** satu per satu (cuaca, muslim, sepakbola), dan latarnya dibuat transparan agar wallpaper tetap terlihat.
 - **Kustomisasi TV lewat HP-mu!** 📱 karena mengetik dengan remote begitu merepotkan, TV menampilkan sebuah alamat dan PIN; buka alamat itu di browser HP (satu Wi-Fi dengan TV), yang bisa kamu lakukan adalah:
   - **Kirim link playlist M3U, akun Xtream, atau file M3U** langsung dari HP, dengan tempel (paste) atau pilih file.
@@ -62,6 +33,49 @@ Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi
   - Sambung ulang otomatis saat siaran putus.
 - **Pembaruan dalam aplikasi** dari halaman rilis, dengan pemeriksaan otomatis harian yang bisa dimatikan.
 
+💡 **Tips:** untuk menambah aplikasi ke taskbar, **tekan dan tahan OK** pada ikonnya (di desktop atau Start Menu), lalu pilih **Sematkan ke taskbar**. Dari menu yang sama kamu juga bisa melepasnya atau menggeser urutannya.
+
+## 🛰️ Persyaratan sistem
+
+| | Kebutuhan |
+|---|---|
+| Sistem operasi | **Android TV / Google TV, Android 8.0 (API 26) atau lebih baru** |
+| Perangkat | TV atau box Android TV yang mendukung launcher (`LEANBACK`), dengan remote berisi **D-pad** (atas, bawah, kiri, kanan, OK, Back) |
+| Layar | Dirancang untuk **Full HD (1920×1080)**; resolusi lain tetap bisa dipakai, ukuran tampilan bisa sedikit berbeda |
+| Memori | RAM **2 GB atau lebih** disarankan (belum diuji di perangkat 1 GB) |
+| Penyimpanan | Beberapa puluh MB untuk aplikasi, ditambah ruang untuk wallpaper dan daftar putar IPTV |
+| Internet | Diperlukan untuk cuaca, sepakbola, IPTV, dan pembaruan. Jam, jadwal sholat, dan adzan berjalan **tanpa internet** |
+| Perangkat tambahan (opsional) | HP di jaringan Wi-Fi yang sama, untuk mengirim wallpaper, playlist IPTV, dan kunci API lewat halaman web dari TV |
+
+☑️ **Sudah diuji di:** TV Coocaa (Android TV). Di merek lain mungkin ada perbedaan, terutama cara mengganti launcher bawaan dan perilaku saat TV standby. ☑️
+
+⚠️ **Tidak didukung:** perangkat Android di bawah 8.0, serta HP dan tablet biasa (aplikasi ini dibuat untuk layar TV dan remote). ⚠️
+
+## ⬇️ Unduh
+Ambil APK terbaru di halaman rilis:
+
+🚀 **https://github.com/riieltime/TVWindows-Release/releases** 🚀
+
+## ✔️ Pasang
+1. Unduh file `DesktopTV-v<versi>.apk` dari halaman rilis di atas.
+2. Pasang ke TV, salah satu dari:
+   - **Flashdisk**: salin APK ke flashdisk, colokkan ke TV, lalu buka lewat pengelola file.
+   - **ADB**:
+     ```
+     adb connect <IP-TV>:5555
+     adb install <nama_file.apk>
+     ```
+3. Tekan Home di TV, pilih **Desktop TV**, lalu "Selalu". Jika TV tidak menawarkan pilihan launcher, atur lewat Pengaturan → Aplikasi → Aplikasi default → Layar utama (nama menu beda per merek; sebagian Google TV tidak mengizinkan mengganti launcher).
+4. Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi (lihat bagian *Pembaruan*).
+
+## 🔐 Izin yang diminta
+- **Internet dan status jaringan**: memuat cuaca, jadwal bola, dan siaran IPTV.
+- **Layanan latar belakang (media) dan notifikasi**: memutar adzan saat TV standby atau saat membuka aplikasi lain.
+- **Jalankan saat TV menyala**: memasang ulang alarm adzan setelah TV dihidupkan kembali atau aplikasi diperbarui.
+- **Wake lock**: menjaga pemutaran adzan dan siaran tetap berjalan.
+- **Pasang aplikasi dari sumber tidak dikenal**: hanya untuk fitur pembaruan dalam aplikasi, diminta saat pertama kali memperbarui.
+- **Copot pasang paket**: menghapus aplikasi dari menu tahan OK.
+
 ## ✔️ Kontrol remote
 | Aksi | Hasil |
 |---|---|
@@ -74,20 +88,7 @@ Setelah terpasang, versi berikutnya bisa diperbarui langsung dari dalam aplikasi
 | Back | Tutup Start Menu / panel / menu |
 | Home | Kembali ke desktop |
 
-Favorit awal diisi otomatis dari aplikasi populer yang terpasang (YouTube, Netflix, dll.), lalu bisa diubah bebas.
-
-## ✔️ Pasang
-1. Unduh file `DesktopTV-v<versi>.apk` dari halaman rilis di atas.
-2. Pasang ke TV, salah satu dari:
-   - **Flashdisk**: salin APK ke flashdisk, colokkan ke TV, lalu buka lewat pengelola file.
-   - **ADB**:
-     ```
-     adb connect <IP-TV>:5555
-     adb install <nama_file.apk>
-     ```
-3. Tekan Home di TV, pilih **Desktop TV**, lalu "Selalu". Jika TV tidak menawarkan pilihan launcher, atur lewat Pengaturan → Aplikasi → Aplikasi default → Layar utama (nama menu beda per merek; sebagian Google TV tidak mengizinkan mengganti launcher).
-
-## Pembaruan
+## 🔃 Pembaruan
 Buka **^ → Tampilan & wallpaper → Periksa pembaruan**. Jika ada versi baru, tekan **Unduh & pasang** dan setujui pemasangan di layar. Pertama kali, TV akan meminta izin "pasang aplikasi dari sumber tidak dikenal" untuk Desktop TV. Android hanya memasang pembaruan yang ditandatangani dengan kunci yang sama, jadi file palsu akan ditolak.
 
 ## ⚠️ Catatan penting
