@@ -7,17 +7,16 @@
 > Proyek hobi, tidak berafiliasi dengan Microsoft. "Windows" hanya menggambarkan gaya tampilannya.
 
 ## ✔️ Fitur
-- **Desktop**: wallpaper dan ikon semua aplikasi, mengalir ke bawah lalu ke kolom berikutnya.
-- **Taskbar**: tombol Start, kotak Cari, aplikasi favorit, cuaca mini di kiri, tray (Wi-Fi/Ethernet, volume dengan persentase), jam, dan tanggal di kanan. Tombol **^** membuka menu pengaturan tambahan.
-- **Start Menu**: pencarian, "Disematkan" (favorit), "Semua aplikasi", dan tombol Pengaturan.
-- **Pengaturan cepat** (klik tray): Wi-Fi, Bluetooth, Layar, Suara, Penyimpanan, semua pengaturan, dan volume.
-- **Salam dan jam** dengan font tulisan tangan, plus kartu **jadwal sholat** dan kalender Hijriyah.
+- **Salam, jam, dan tanggal** dengan font tulisan tangan, disusul baris **lokasi + cuaca** (suhu dan kondisi). Di bawahnya ada kotak ringkas **sholat berikutnya** dengan hitung mundur, tombol adzan ON/OFF, dan kalender Hijriyah serta hari raya.
 - **Adzan**: otomatis pada waktu sholat yang kamu pilih, dengan suara Subuh terpisah. Bisa berbunyi saat TV standby atau sedang di aplikasi lain, dan bisa dimatikan.
-- **Widget cuaca** (Open-Meteo): kondisi, suhu, terasa, lembap, angin, peluang hujan, per jam, dan 5 hari.
-- **Widget sepakbola** dengan tiga tab:
-  - **Hari ini**: jadwal dan skor laga dari semua liga yang tersedia, liga tim favoritmu di atas, plus stasiun TV yang menyiarkan (bila tersedia).
+- **Cuaca** (Open-Meteo): suhu dan kondisi di desktop dan taskbar; menu cuaca untuk ganti kota atau **lokasi otomatis**.
+- **Widget sepakbola** dengan empat tab:
+  - **Hari ini**: jadwal dan skor laga dari semua liga yang tersedia, liga tim favoritmu di atas, stasiun TV (bila tersedia), dan **hasil kemarin** di bagian bawah.
   - **Tim saya**: hasil terakhir dan laga berikutnya, lengkap dengan peringkat. Bisa memilih **sampai 3 tim favorit** dari liga mana pun.
   - **Klasemen**: tabel liga tim favoritmu, lengkap dengan logo tim.
+  - **Live**: semua laga yang sedang berlangsung dengan titik merah berkedip, plus laga yang akan mulai dalam 3 jam.
+
+  Saat tim favoritmu mencetak gol, kickoff, atau selesai bertanding, kotak pemberitahuan singkat muncul di layar launcher.
 
   Liga yang tersedia: Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Champions League, dan BRI Super League.
 - **Widget bisa dimatikan** satu per satu (cuaca, muslim, sepakbola), dan latarnya dibuat transparan agar wallpaper tetap terlihat.
@@ -71,6 +70,7 @@ Ambil APK terbaru di halaman rilis:
 ## 🔐 Izin yang diminta
 - **Internet dan status jaringan**: memuat cuaca, jadwal bola, dan siaran IPTV.
 - **Layanan latar belakang (media) dan notifikasi**: memutar adzan saat TV standby atau saat membuka aplikasi lain.
+- **Lokasi (opsional)**: hanya bila kamu menyalakan lokasi otomatis, untuk cuaca dan waktu sholat di tempatmu. Jika tidak diizinkan, launcher memakai kota pilihanmu.
 - **Jalankan saat TV menyala**: memasang ulang alarm adzan setelah TV dihidupkan kembali atau aplikasi diperbarui.
 - **Wake lock**: menjaga pemutaran adzan dan siaran tetap berjalan.
 - **Pasang aplikasi dari sumber tidak dikenal**: hanya untuk fitur pembaruan dalam aplikasi, diminta saat pertama kali memperbarui.
@@ -81,15 +81,15 @@ Ambil APK terbaru di halaman rilis:
 |---|---|
 | OK pada ikon | Buka aplikasi |
 | **Tahan OK** pada ikon | Menu: sematkan/lepas dari taskbar, geser urutan, info, copot pasang |
-| OK pada widget cuaca | Menu: ganti kota, ukuran, muat ulang |
-| Kiri/kanan pada tab widget sepakbola | Pindah tab (Hari ini / Tim saya / Klasemen) |
-| Tombol ^ di taskbar | Pengaturan TV, jaringan, IPTV, input, wallpaper & tampilan |
+| OK pada baris lokasi + cuaca | Menu: lokasi otomatis, ganti kota, muat ulang |
+| Kiri/kanan pada tab widget sepakbola | Pindah tab (Hari ini / Tim saya / Klasemen / Live) |
+| Tombol ^ di taskbar | Pengaturan TV, jaringan, IPTV, input, Pengaturan launcher, adzan |
 | Kiri saat memutar IPTV | Buka daftar saluran (tekan sekali untuk saluran, dua kali untuk grup) |
 | Back | Tutup Start Menu / panel / menu |
 | Home | Kembali ke desktop |
 
 ## 🔃 Pembaruan
-Buka **^ → Tampilan & wallpaper → Periksa pembaruan**. Jika ada versi baru, tekan **Unduh & pasang** dan setujui pemasangan di layar. Pertama kali, TV akan meminta izin "pasang aplikasi dari sumber tidak dikenal" untuk Desktop TV. Android hanya memasang pembaruan yang ditandatangani dengan kunci yang sama, jadi file palsu akan ditolak.
+Buka **^ → Pengaturan launcher → Periksa pembaruan**. Jika ada versi baru, tekan **Unduh & pasang** dan setujui pemasangan di layar. Pertama kali, TV akan meminta izin "pasang aplikasi dari sumber tidak dikenal" untuk Desktop TV. Android hanya memasang pembaruan yang ditandatangani dengan kunci yang sama, jadi file palsu akan ditolak.
 
 ## ⚠️ Catatan penting
 - **Data sepakbola** memakai endpoint publik ESPN yang **tidak resmi**, sehingga bentuk datanya bisa berubah tanpa pemberitahuan. Untuk **BRI Super League**, data diambil dari situs resmi I.League dengan membaca halaman web, jadi bisa berhenti bekerja bila tampilan situsnya berubah.
@@ -98,6 +98,15 @@ Buka **^ → Tampilan & wallpaper → Periksa pembaruan**. Jika ada versi baru, 
 - **Wallpaper dan logo Start** digambar sendiri lewat kode (bukan aset Microsoft). Font salam dan jam memakai **Story Script** (SIL Open Font License); font lain memakai sans-serif sistem.
 - **Emoji cuaca** bergantung pada font emoji di TV.
 - **Tidak menyediakan playlist M3U maupun akun Xtream.** Cari sendiri dan gunakan playlist resmi atau yang memang boleh kamu tonton, agar tidak melanggar aturan.
+- **Lokasi otomatis** bergantung pada TV. Banyak TV tidak punya GPS; lokasi hanya bisa didapat bila sistem TV menyediakan layanan lokasi lewat jaringan. Jika gagal, launcher kembali memakai kota pilihanmu.
+- **Notifikasi gol** hanya muncul saat launcher sedang di layar, dan baru muncul setelah data dimuat ulang, jadi tidak real-time per detik.
+
+## ©️ Hak cipta dan ketentuan
+Hak Cipta © 2026 Riielt. Desktop TV gratis dipakai, tetapi **dilarang dijual atau diunggah ulang untuk keuntungan**, dan dilarang dibongkar, diubah, atau dibungkus ulang lalu disebarkan sebagai karya sendiri.
+
+Unduhan resmi hanya dari halaman rilis ini. Keaslian aplikasi bisa diperiksa di **^ → Pengaturan launcher → Tentang**.
+
+Desktop TV tidak berafiliasi dengan Microsoft maupun penyedia siaran dan data olahraga mana pun.
 
 ## Terima kasih dan selamat mencoba
 Windows 11 Style by **Riielt**
