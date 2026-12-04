@@ -108,5 +108,7 @@ Unduhan resmi hanya dari halaman rilis ini. Keaslian aplikasi bisa diperiksa di 
 
 Desktop TV tidak berafiliasi dengan Microsoft maupun penyedia siaran dan data olahraga mana pun.
 
+[Baca ketentuan lengkap](License.txt)
+
 ## Terima kasih dan selamat mencoba
 Windows 11 Style by **Riielt**
