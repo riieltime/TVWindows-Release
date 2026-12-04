@@ -1,0 +1,61 @@
+DesktopTV — HAK CIPTA DAN KETENTUAN PENGGUNAAN
+==============================================
+
+Hak Cipta © 2026 Riielt. Seluruh hak dilindungi.
+
+DesktopTV (launcher bergaya Windows 11 untuk Android TV) adalah karya milik
+Riielt. Kode sumbernya tidak dibuka untuk umum. APK dibagikan secara gratis
+agar bisa dipakai siapa saja.
+
+BOLEH
+-----
+- Memasang dan memakai DesktopTV di perangkat pribadi atau milik sendiri,
+  tanpa biaya.
+- Membagikan tautan unduhan resmi kepada orang lain.
+- Membagikan berkas APK utuh, tanpa perubahan apa pun, secara gratis dan
+  dengan menyebut sumber resminya.
+
+TIDAK BOLEH
+-----------
+- Menjual DesktopTV, atau memungut bayaran dalam bentuk apa pun untuk
+  mengunduhnya, memasangnya, atau mengaksesnya.
+- Mengunggah ulang APK ke situs, toko aplikasi, atau saluran lain untuk
+  mendapatkan keuntungan, termasuk lewat iklan, tautan berbayar, penghasil
+  uang dari unduhan, atau donasi yang dikaitkan dengan unduhan.
+- Membongkar, mengubah, menandatangani ulang, atau membungkus ulang
+  aplikasi lalu menyebarkannya sebagai karya sendiri, atau dengan nama,
+  logo, dan identitas pengembang yang dihapus atau diganti.
+- Menyebarkan versi yang telah diubah dengan tetap memakai nama DesktopTV.
+
+SUMBER RESMI
+------------
+Unduhan resmi hanya dari: github.com/riieltime/TVWindows-Release
+Versi dari sumber lain tidak dijamin aman dan keasliannya tidak dapat
+dipastikan. Tanda tangan aplikasi dapat diperiksa di:
+Pengaturan launcher -> Tentang.
+
+PELANGGARAN
+-----------
+Pelanggaran dapat ditindaklanjuti, antara lain dengan permintaan penurunan
+konten (takedown) kepada penyedia layanan tempat unggahan berada.
+
+PIHAK KETIGA
+------------
+DesktopTV memakai komponen dan layanan pihak ketiga, dengan lisensinya
+masing-masing. Font Story Script berlisensi SIL Open Font License
+(lihat StoryScript-OFL.txt). Nama dan merek lain milik pemiliknya masing-
+masing. DesktopTV tidak berafiliasi dengan Microsoft maupun dengan penyedia
+siaran dan data olahraga mana pun.
+
+TANPA JAMINAN
+-------------
+DesktopTV disediakan "apa adanya", tanpa jaminan dalam bentuk apa pun.
+
+---------------------------------------------------------------------------
+English summary
+---------------------------------------------------------------------------
+Copyright (c) 2026 Riielt. All rights reserved. Free for personal use.
+Redistribution of the unmodified APK is allowed only free of charge and with
+credit to the official source. Selling, monetized re-uploads, and modified or
+repackaged versions distributed under the DesktopTV name are not permitted.
+Official downloads: github.com/riieltime/TVWindows-Release
